@@ -30,3 +30,12 @@ Actively research and download useful authentic photographs/graphics with local 
 - The default is 16:9. Inspect a vertical version separately; a crop does not constitute a finished 9:16 composition.
 
 For code changes, run `npm run check` and relevant rendering integration checks. For a project edit, validate, render affected samples, and run project QA; rerender the final when needed. Keep reusable improvements in packages, topic facts in projects, and verified results in the project's review record.
+
+## Engineering judgment and diminishing returns
+
+- Start from the actual requirement, defect or evidenced risk. Prefer the simplest reliable solution and existing patterns. Treat working alternatives and stylistic preferences as optional, not defects.
+- Before a nontrivial refactor, abstraction, dependency, fallback or extra safeguard, identify its concrete benefit, a simpler alternative (including no change), and its maintenance/regression cost. Do not reverse a previous agent's sound decision without new evidence.
+- During audits/reviews, separate blocking defects and material risks from optional ideas. Fix or prioritize the former; do not manufacture findings or automatically implement every suggestion. Prefer focused, behavior-preserving changes and risk-proportionate tests.
+- Stop when acceptance criteria and applicable quality gates are met and no material improvement remains. In the existing PR/handoff, briefly state why further work is unnecessary or defer justified follow-ups. A no-change review is a valid outcome.
+- This is not permission to skip required tests, security, correctness, accessibility, data integrity, agreed architecture/debt work or approval gates. Autonomy includes deciding what not to change.
+- For film iterations, use the existing visual rubric; regenerate or revise for evidenced failures, not novelty alone. Preserve provenance, source verification and final inspection.
